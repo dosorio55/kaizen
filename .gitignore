@@ -1,0 +1,26 @@
+# Build artifacts
+/kaizen
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+
+# Coverage
+/coverage/
+/coverage.out
+
+# Local SQLite artifacts
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Local environment
+.env
+.env.local
+
+# OS and editor artifacts
+.DS_Store
+.idea/
+.vscode/
